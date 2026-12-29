@@ -8,7 +8,7 @@ Most users probably don't need all 26 addons, but they currently all run simulta
 
 In the future, I'd like to move towards a more flexible architecture that allows more customization in each user's addon roster while still providing inter-addon integrations where possible. The goal is to maintain the consolidation, integration, and convenience that makes this addon different from having a list of tampermonkey scripts while allowing it to cater to a wider range of preferences, play styles, and hardware capabilities. <br/>
 
-School has been taking up a lot more of my time than it did when I started this project, and I can't maintain or update it as frequently as I could before. I've received many questions timelines and updates, especially with the release of 4.0. <br/>
+School has been taking up a lot more of my time than it did when I started this project, and I can't maintain or update it as frequently as I could before. I've received many questions about timelines and updates, especially with the release of 4.0. <br/>
 
 I will definitely be coming back to this project, but as of right now, I don't know when that will be. I'd rather be transparent and not make promises I can't keep. <br/>
 
