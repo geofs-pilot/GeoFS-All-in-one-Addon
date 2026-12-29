@@ -1,16 +1,25 @@
 # GeoFS-All-in-one-Addon
-## IMPORTANT STUFF!!
 ### Please read the README in its entirety to make sure you are installing the script correctly and to stay informed on updates and changes.
 
-GeoFS 4.0: There is currently no support for GeoFS 4.0 beta, and running this addon will cause it to crash. I won't be adding support until a stable production version of 4.0 comes out. In the meantime I also apologize for the long wait since I began the new update - school has been keeping me very busy this year <br/>
+#### Updates, school, and where this is going next: 
+This addon was originally created for my personal use, and making it public was kind of an afterthought. Since then, it's grown from under ten addons to 26. With the release of GeoFS 4.0 and a growing list of available addons, selecting, integrating, and maintaining them has become increasingly complex. <br/>
 
-Another note: I've disabled the camera cycling addon for now as its keybind interferes with the flightradar addon that many are using. It will be bound to a different key in the next update, but for now this temporarily fixes the conflict. <br/>
+Most users probably don't need all 26 addons, but they currently all run simultaneously and eat up system resources and hurt performance. This isn't flexible and defeats the purpose of an "All-in-one" addon. <br/>
 
-Upcoming: another update that will add: Maritime Structures, Geofs Utilities, GeoFS Radio, GeoFS Flightradar, updates to overpowered engines to allow AP at high speeds, possibly a script that increases the steering angle, updated instructions panel, and a few bug fixes. However, please be patient as I don't have much time for development at the moment. <br/>
+In the future, I'd like to move towards a more flexible architecture that allows more customization in each user's addon roster while still providing inter-addon integrations where possible. The goal is to maintain the consolidation, integration, and convenience that makes this addon different from having a list of tampermonkey scripts while allowing it to cater to a wider range of preferences, play styles, and hardware capabilities. <br/>
 
-NOTE: A massive update has just been made, allowing the tampermonkey scripts to run as normal scripts without GM functions. Running the bookmarklet or main.js will have full functionality of the tampermonkey scripts. Also, the addon GeoFS-Chat-Fix has been added, AI ATC now has a toggle so that pressing D can either open the text or voice input, and pressing [/] now toggles autothrottle. Joystick support has also been added to autoland++. See instructions for further details. <br/>
+School has been taking up a lot more of my time than it did when I started this project, and I can't maintain or update it as frequently as I could before. I've received many questions timelines and updates, especially with the release of 4.0. <br/>
 
-## Ok now the normal stuff
+I will definitely be coming back to this project, but as of right now, I don't know when that will be. I'd rather be transparent and not make promises I can't keep. <br/>
+
+In the meantime, here are some cool new addons worth checking out: [GeoFS Living World Addon](https://github.com/MVX-star/GeoFS-Living-World-Addon), [Geofs-EFB-Geofs-first-3d-ipad-](https://github.com/apex-dragon-YT/Geofs-EFB-Geofs-first-3d-ipad-), [Geofs-dashboard](https://github.com/yogeshwar-op/Geofs-dashboard).
+
+Thank you to everyone who has used this project, starred it, forked it, provided feedback, and shown interest in its development. 
+
+#### GeoFS 4.0: 
+There is currently no support for GeoFS 4.0, and running this addon may cause it to crash. 
+
+## GeoFS-All-in-one-Addon
 Born out of my obsession with having all the addons I could ever need in one place, this addon contains 26 addons, their instructions, and detailed flight procedures, compiled together. <br/>
  -Several of the addons have received some kind of modification/update to ensure full functionality, and to make sure they can run well together <br/>
 -If you would like the un-compressed version of one of the scripts, open an issue or ping me on discord (@geofs_pilot_09286) <br/>
