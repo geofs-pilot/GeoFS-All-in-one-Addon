@@ -34,7 +34,7 @@ Born out of my obsession with having all the addons I could ever need in one pla
 Note: depending on the size of your screen, everything might not fit on the UI bar. If this happens, simply zoom out the site (ctrl-). Some of the scripts included need Tampermonkey, so I recommend using that method, but if you really don't want to, you can inject the script into the console. 
 ### Console
 #### Bookmarklet
--Bookmark any page, left click on it, press Edit, and replace the URL with the contents of bookmarklet.js <br/>
+-Bookmark any page, right-click it, press Edit, and replace the URL with the contents of bookmarklet.js <br/>
 -Run the script **BEFORE** GeoFS loads. You will have to do this every time you open GeoFS. <br/>
 -No need to update, automatically runs latest version <br/>
 #### Pasting into console
